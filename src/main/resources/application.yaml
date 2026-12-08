@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: BookShow
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/bookshow_db
+    username: root
+    password: root@123
+
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
