@@ -76,7 +76,7 @@ public class ShowService {
                 endTime.plusMinutes(PREPARATION_BUFFER_MINUTES);
 
         long conflict = showRepository
-                .countByScreen_IdAndStatusNotAndStartTimeLessThanAndScreenAvailableAtGreaterThan(
+                .countByScreen_IdAndStatusAndStartTimeLessThanAndScreenAvailableAtGreaterThan(
                         screenId,
                         ShowStatus.SCHEDULED,
                         screenAvailableAt,

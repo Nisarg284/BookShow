@@ -12,7 +12,7 @@ import java.util.List;
 @Repository
 public interface ShowRepository extends JpaRepository<MovieShow,Long> {
 
-    long countByScreen_IdAndStatusNotAndStartTimeLessThanAndScreenAvailableAtGreaterThan
+    long countByScreen_IdAndStatusAndStartTimeLessThanAndScreenAvailableAtGreaterThan
             (
             Long screenId,
             ShowStatus status,
