@@ -137,5 +137,22 @@ public class GlobalExceptionHandler {
     }
 
 
+    @ExceptionHandler(ShowNotFoundException.class)
+    public ResponseEntity<ApiError> handleShowNotFound(
+            ShowNotFoundException exception,
+            HttpServletRequest request
+    ){
+        ApiError error = new ApiError(
+                Instant.now(),
+                404,
+                "Not Found",
+                exception.getMessage(),
+                request.getRequestURI()
+        );
+
+        return ResponseEntity.status(HttpStatus.NOT_FOUND).body(error);
+    }
+
+
 
 }
