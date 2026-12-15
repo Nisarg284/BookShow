@@ -35,7 +35,7 @@ public class ShowSeat {
 
     @ManyToOne(fetch = FetchType.LAZY,optional = false)
     @JoinColumn(name = "show_id",nullable = false)
-    private MovieShow movieShow;
+    private MovieShow show;
 
 
     @ManyToOne(fetch = FetchType.LAZY,optional = false)
@@ -62,8 +62,8 @@ public class ShowSeat {
 
     }
 
-    public ShowSeat(MovieShow movieShow, Seat seat, BigDecimal price) {
-        this.movieShow = movieShow;
+    public ShowSeat(MovieShow show, Seat seat, BigDecimal price) {
+        this.show = show;
         this.seat = seat;
         this.price = price;
         this.status = ShowSeatStatus.AVAILABLE;

@@ -14,7 +14,7 @@ public interface ShowSeatRepository extends JpaRepository<ShowSeat, Long> {
             select ss
             from ShowSeat ss
             join fetch ss.seat
-            where ss.movieShow.id = :showId
+            where ss.show.id = :show_id
             order by ss.seat.rowLabel ASC,
             ss.seat.seatNumber ASC
             """)
