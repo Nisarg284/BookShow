@@ -1,8 +1,7 @@
-package com.n23.bookshow.booking.entity;
+package com.n23.bookshow.user.entity;
 
 
 import jakarta.persistence.*;
-import jakarta.validation.constraints.Email;
 import lombok.Getter;
 
 @Entity

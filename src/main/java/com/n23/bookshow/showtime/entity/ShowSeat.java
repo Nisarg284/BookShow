@@ -68,4 +68,14 @@ public class ShowSeat {
         this.price = price;
         this.status = ShowSeatStatus.AVAILABLE;
     }
+
+    public void holdUntil(LocalDateTime expiresAt){
+
+        if (this.status != ShowSeatStatus.AVAILABLE){
+            throw new IllegalStateException("Only available seats can be held");
+        }
+
+        this.status = ShowSeatStatus.HELD;
+        this.holdExpiresAt = expiresAt;
+    }
 }

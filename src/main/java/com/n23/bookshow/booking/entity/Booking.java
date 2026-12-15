@@ -2,9 +2,9 @@ package com.n23.bookshow.booking.entity;
 
 
 import com.n23.bookshow.showtime.entity.MovieShow;
+import com.n23.bookshow.user.entity.User;
 import jakarta.persistence.*;
 import lombok.Getter;
-import org.hibernate.annotations.ManyToAny;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;

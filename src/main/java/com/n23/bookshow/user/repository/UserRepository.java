@@ -1,6 +1,6 @@
-package com.n23.bookshow.booking.repository;
+package com.n23.bookshow.user.repository;
 
-import com.n23.bookshow.booking.entity.User;
+import com.n23.bookshow.user.entity.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;
