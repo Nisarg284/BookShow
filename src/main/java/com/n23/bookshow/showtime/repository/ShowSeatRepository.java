@@ -31,12 +31,12 @@ public interface ShowSeatRepository extends JpaRepository<ShowSeat, Long> {
 
     @Lock(LockModeType.PESSIMISTIC_WRITE)
     @Query("""
-select ss
-from ShowSeat ss
-where ss.show.id = :showId
-and ss.id in  :showSeatIds
-order by ss.id
-""")
+            select ss
+            from ShowSeat ss
+            where ss.show.id = :showId
+            and ss.id in  :showSeatIds
+            order by ss.id
+            """)
     List<ShowSeat> findAllForUpdateByShowIdAndIds(
             @Param("showId") Long showId,
             @Param("showSeatIds")Collection<Long>showSeatIds
